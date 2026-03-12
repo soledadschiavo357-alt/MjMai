@@ -2,10 +2,10 @@
 # 格式: /source  /destination  status
 
 # 1. 独享成品号 (Naifei ID: 243)
-/go/buy-private  https://www.naifeistation.com/index/buy?id=243&invite=3903  302
+/go/buy-private  https://buyaipro.com/product/midjourney-standard  302
 
 # 2. 代充升级 (Naifei ID: 259)
-/go/recharge     https://www.naifeistation.com/index/buy?id=259&invite=3903  302
+/go/recharge     https://buyaipro.com/product/midjourney-daichong  302
 
 # 3. 拼车共享号 (Accboy)
 /go/shared       https://accboyytbxmdh.acceboy.com/zh-cn-cny/buy-midjourney   302
